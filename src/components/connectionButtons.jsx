@@ -7,7 +7,7 @@ import { MdOutlineMail } from "react-icons/md";
 import TooltipButton from "./uicomponents/tooltip";
 
 const icons = [
-  { Icon: FaInstagram, label: "Instagram", link: "#" },
+  { Icon: FaInstagram, label: "Instagram", link: "https://www.instagram.com/shubh.u.u?igsh=Zmx2cng1NWt5Z2Ft" },
   { Icon: FiGithub, label: "GitHub", link: "https://github.com/PrudenceShubh" },
   { Icon: CiLinkedin, label: "LinkedIn", link: "https://www.linkedin.com/in/shubham-kumar-vishwakarma-31865b2a0/" },
   { Icon: BsTwitterX, label: "Twitter / X", link: "#" },

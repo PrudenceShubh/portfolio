@@ -8,7 +8,7 @@ const Themebutton = () => {
   const { theme, handletheme } = useContext(Themecontext);
 
   return (
-    <button onClick={handletheme} className='text-l max-sm:text-2xl border rounded-full p-1'>
+    <button onClick={handletheme} className='text-l max-sm:text-xl border rounded-full p-1'>
       {theme=="dark"? <MdDarkMode/> : <MdLightMode/>}
     </button>
   );

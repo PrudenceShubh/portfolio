@@ -33,12 +33,12 @@ const Aboutme = () => {
  const {theme} = useContext(Themecontext)
     
   return (
-    <div className='pt-16 pb-6'>
+    <div className='pt-16 max-sm:pl-4 max-sm:pr-4 max-lg:pr-4 max-lg:pl-4 pb-6'>
       <div className='pt-2 pb-2'>
         <p className='text-l font-light text-[#909092]'>About </p>
         <p className='font-bold text-2xl'>Me</p>
       </div>
-      <div className='flex gap-4 h-65 pt-2 pb-4 '>
+      <div className='flex gap-4 h-auto flex-wrap pt-2 pb-4 '>
         <img className='h-65 w-50 object-cover  shadow-2xl  border-1 border-gray-400 rounded-xl ' src={userprofileimg} alt="user profile" />
         <div className='flex flex-col gap-1.5'>
             <p className='text-2xl font-bold'>Shubham Kumar Vishwakarma</p>

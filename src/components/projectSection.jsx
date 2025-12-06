@@ -11,12 +11,12 @@ const ProjectSection = () => {
   const { theme } = useContext(Themecontext);
 
   return (
-    <div className=" pt-16">
-      <div className="text-l pt-2  ">
+    <div className=" pt-16  ">
+      <div className="text-l max-sm:pl-4 max-lg:pl-4  pt-2    ">
         <p className="font-light text-l text-[#909092]">Featured</p>
         <p className="text-2xl font-bold">Projects</p>
       </div>
-      <div className="grid grid-cols-2 relative w-full h-auto  pt-8 items-center justify-center  gap-10 ">
+      <div className="grid grid-cols-2 max-sm:grid-cols-1  relative w-full h-auto  pt-8 items-center justify-center  gap-10 ">
         {projectDetails.map((items) => (
           <div
             key={items.id}
@@ -83,7 +83,7 @@ const ProjectSection = () => {
             }}
           >
             <div
-              className={`w-130 p-4 rounded-xl shadow-xl flex justify-center   ${
+              className={`w-130 max-sm:w-full p-4 rounded-xl shadow-xl flex justify-center   ${
                 theme === "dark"
                   ? "bg-white text-black "
                   : "bg-black/90 text-white  "
@@ -97,16 +97,16 @@ const ProjectSection = () => {
                   <img
                     src={activate.src}
                     alt={activate.title}
-                    className=" border-none w-[90%] rounded-xl shadow-2xl"
+                    className=" border-none w-[95%] rounded-xl shadow-2xl"
                   />
                 </div>
                 <div className="flex flex-col gap-1 pt-2 w-[90%]">
                   <div>
-                    <p className="text-xl font-semibold">Description</p>
+                    <p className="text-xl font-bold pt-2">Description</p>
                     <p className="">{activate.description}</p>
                   </div>
                   <div>
-                    <p className="text-xl font-semibold ">earnings</p>
+                    <p className="text-xl font-bold pt-2 ">earnings</p>
                     <p className="">{activate.learnings}</p>
                   </div>
                 </div>

@@ -10,7 +10,7 @@ import Footer from '../components/footer'
 
 const Homepage = () => {
   return (
-    <div>
+    <div className='min-h-screen w-full overflow-x-hidden'>
         
         <Navebar/>
         <Userprofile/>

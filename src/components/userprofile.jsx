@@ -18,9 +18,9 @@ const Userprofile = () => {
   const { theme } = useContext(Themecontext);
 
   return (
-    <div className="flex bg-red-500  max-sm:pl-2 max-sm:pr-2  flex-col pt-58">
+    <div className="flex max-sm:pl-4 max-sm:pr-4 max-lg:pl-4 max-lg:pr-4 flex-col pt-58">
       <div>
-        <img className="w-24 max-sm:w-30 rounded-full" src={userprofileimg} alt="User" />
+        <img className="w-24 max-sm:w-30 max-lg:w-30 rounded-full" src={userprofileimg} alt="User" />
       </div>
 
       <div className="flex flex-col gap-4">
@@ -68,7 +68,7 @@ const Userprofile = () => {
 
         <div className="flex gap-3">
           <Normalbuttons>Resume /CV</Normalbuttons>
-          <Normalbuttons>Get in touch </Normalbuttons>
+          <a href="mailto:shubham.work.holder@gmail.com"><Normalbuttons>Get in touch </Normalbuttons></a>
         </div>
 
         <div>

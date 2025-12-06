@@ -3,7 +3,7 @@ import thoughtimage from "../assets/images/Screenshot_2025-12-06_000640-removebg
 
 const Thought = () => {
   return (
-    <div className='pt-20 pb-20'>
+    <div className='pt-20 max-sm:pl-2 max-sm:pr-2 max-lg:pl-2 max-lg:pr-2 pb-20'>
       <div className="relative border border-[#909092] pt-10 pb-10 px-6 rounded-4xl overflow-hidden">
 
         {/* Background Image + Blur */}
