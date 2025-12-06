@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* ==== Editor.js Theme Customization ==== */
+
+/* + Button (add tool) */
+.ce-toolbar__plus {
+  filter: invert(1);
+  opacity: 0.9;
+}
+
+/* Toolbox (menu that appears after +) */
+.ce-toolbox {
+  background-color: var(--toolbox-bg, #ffffff);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+/* Inline toolbar (bold, italic, etc.) */
+.ce-inline-toolbar {
+  background-color: var(--inline-toolbar-bg, #ffffff);
+  color: var(--inline-toolbar-text, #000000);
+  border-radius: 6px;
+}
+
+/* Dark mode override */
+body.dark .ce-toolbar__plus {
+  filter: invert(0);
+}
+
+body.dark .ce-toolbox,
+body.dark .ce-inline-toolbar {
+  background-color: #222;
+  color: #fff;
+}
+
+body.dark .ce-popover-item:hover {
+  background-color: #333;
+}
+.ce-toolbar__plus {
+  width: 32px;
+  height: 32px;
+  background-color: transparent !important;
+}
