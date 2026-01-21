@@ -10,9 +10,9 @@ const icons = [
   { Icon: FaInstagram, label: "Instagram", link: "https://www.instagram.com/shubh.u.u?igsh=Zmx2cng1NWt5Z2Ft" },
   { Icon: FiGithub, label: "GitHub", link: "https://github.com/PrudenceShubh" },
   { Icon: CiLinkedin, label: "LinkedIn", link: "https://www.linkedin.com/in/shubham-kumar-vishwakarma-31865b2a0/" },
-  { Icon: BsTwitterX, label: "Twitter / X", link: "#" },
+  { Icon: BsTwitterX, label: "Twitter / X", link: "https://x.com/Shubhamkum54502" },
   { Icon: MdOutlineMail, label: "Email", link: "mailto:shubham.work.holder@gmail.com" },
-  { Icon: FiYoutube, label: "YouTube", link: "#" },
+  { Icon: FiYoutube, label: "YouTube", link: "https://youtube.com/@shubhamkumarvishwakarma1785?si=NgdWZVJkR6Ct2GKQ" },
 ];
 
 const ConnectionButtons = () => {
